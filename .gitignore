@@ -1,3 +1,17 @@
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native build artifacts
+/ios
+/android
+*.orig.*
+
+# macOS
+.DS_Store
+
 # Logs
 logs
 *.log
@@ -141,3 +155,16 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Expo
+.expo/
+dist-web/
+
+# AWS CDK
+infra/cdk.out/
+cdk.out/
+
+# EAS / native build artifacts
+*.apk
+*.aab
+*.keystore
